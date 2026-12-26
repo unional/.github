@@ -48,7 +48,7 @@ jobs:
 
       - name: codecov
         if: matrix.os == 'ubuntu-latest' && matrix.node-version == 20
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         # A coverage upload must never fail CI: the tests are the gate.
         continue-on-error: true
         env:
