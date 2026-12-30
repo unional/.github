@@ -5,7 +5,8 @@ on:
       os:
         type: string
         required: false
-        default: '["ubuntu-latest", "macos-latest", "windows-latest"]'
+        # No macOS: its runners are often unavailable. A repo that needs it names it here.
+        default: '["ubuntu-latest", "windows-latest"]'
       node-version:
         type: string
         required: false
